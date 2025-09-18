@@ -23,11 +23,14 @@
             <!-- place navbar here -->
         </header>
         <main>
-
-        <h1>
-        Bienvenido a mi pagina , no hice nada , esta hecho por bootstrap
-        </h1>
-
+            <div class="card">
+                <img class="card-img-top" src="holder.js/100x180/" alt="Title" />
+                <div class="card-body">
+                    <h4 class="card-title">ME ALEGRA QUE ESTAS AQUI BOT</h4>
+                    <p class="card-text">Autor : NICOLAS-SILVANO</p>
+                    <p class="card-text">mail : botsito@gamil.com</p>
+                </div>
+            </div>
 
         </main>
         <footer>
